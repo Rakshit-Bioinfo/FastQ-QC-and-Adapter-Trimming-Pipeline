@@ -1,0 +1,6 @@
+---FASTQ QC & ADAPTER TRIMMING REPORT---
+Total Processed Reads: 41892
+Reads discarded(Bad quality): 23959
+Reads discarded(Too short): 9880
+Reads that had Adapters Trimmed: 9880
+Total high quality reads saved: 8053
